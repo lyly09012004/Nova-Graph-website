@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nova Graph — Graphiste & Direction Artistique</title>
+    <meta name="description" content="Nova Graph — Studio de design graphique sp\u00e9cialis\u00e9 en identit\u00e9 visuelle, branding et cr\u00e9ation digitale.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">NOVA<span>GRAPH</span></a>
+            <button class="menu-toggle" aria-label="Ouvrir le menu" onclick="document.querySelector('.nav-links').classList.toggle('active')">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links">
+                <li><a href="#services">Services</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#contact" class="btn btn-nav">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-bg"></div>
+        <div class="container hero-content">
+            <p class="hero-tag">Studio de design graphique</p>
+            <h1>Des visuels qui<br><span class="gradient-text">marquent les esprits.</span></h1>
+            <p class="hero-description">Nova Graph con\u00e7oit des identit\u00e9s visuelles modernes et percutantes pour les marques qui veulent se d\u00e9marquer.</p>
+            <div class="hero-actions">
+                <a href="#portfolio" class="btn btn-primary">Voir mes projets</a>
+                <a href="#contact" class="btn btn-outline">Me contacter</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <p class="section-tag">Ce que je fais</p>
+            <h2 class="section-title">Mes <span class="gradient-text">services</span></h2>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                    </div>
+                    <h3>Identit\u00e9 visuelle</h3>
+                    <p>Cr\u00e9ation de logos, chartes graphiques et univers de marque coh\u00e9rents et m\u00e9morables.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Design digital</h3>
+                    <p>Cr\u00e9ation de visuels pour le web, r\u00e9seaux sociaux, banni\u00e8res et interfaces.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+                    </div>
+                    <h3>Print & \u00c9dition</h3>
+                    <p>Affiches, flyers, brochures, packaging et tout support d\u2019impression.</p>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+                    </div>
+                    <h3>Direction artistique</h3>
+                    <p>Accompagnement cr\u00e9atif pour d\u00e9finir un univers visuel unique et impactant.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio Section -->
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <p class="section-tag">Mes r\u00e9alisations</p>
+            <h2 class="section-title">Projets <span class="gradient-text">s\u00e9lectionn\u00e9s</span></h2>
+            <div class="portfolio-grid">
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-1.jpg" alt="Projet 1 — Identit\u00e9 visuelle">
+                        <div class="project-overlay">
+                            <span class="project-category">Identit\u00e9 visuelle</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-2.jpg" alt="Projet 2 — Branding">
+                        <div class="project-overlay">
+                            <span class="project-category">Branding</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-3.jpg" alt="Projet 3 — Design digital">
+                        <div class="project-overlay">
+                            <span class="project-category">Design digital</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-4.jpg" alt="Projet 4 — Print">
+                        <div class="project-overlay">
+                            <span class="project-category">Print</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-5.jpg" alt="Projet 5 — Direction artistique">
+                        <div class="project-overlay">
+                            <span class="project-category">Direction artistique</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+                <div class="project-card">
+                    <div class="project-image">
+                        <img src="images/projet-6.jpg" alt="Projet 6 — Packaging">
+                        <div class="project-overlay">
+                            <span class="project-category">Packaging</span>
+                        </div>
+                    </div>
+                    <h3>Nom du projet</h3>
+                    <p>Br\u00e8ve description du projet et de votre r\u00f4le.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <p class="section-tag">Parlons de votre projet</p>
+            <h2 class="section-title">Me <span class="gradient-text">contacter</span></h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <p>Vous avez un projet en t\u00eate\u00a0? Envoyez-moi un message et je vous r\u00e9pondrai dans les plus brefs d\u00e9lais.</p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <a href="mailto:hello@novagraph.fr">hello@novagraph.fr</a>
+                        </div>
+                        <div class="contact-item">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <span>Paris, France</span>
+                        </div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                        </a>
+                        <a href="#" aria-label="Behance">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </a>
+                        <a href="#" aria-label="LinkedIn">
+                            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                    </div>
+                </div>
+                <form class="contact-form" action="#" method="POST">
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Votre nom" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" name="email" placeholder="Votre email" required>
+                    </div>
+                    <div class="form-group">
+                        <select name="service" required>
+                            <option value="" disabled selected>Type de projet</option>
+                            <option value="identite">Identit\u00e9 visuelle</option>
+                            <option value="digital">Design digital</option>
+                            <option value="print">Print & \u00c9dition</option>
+                            <option value="da">Direction artistique</option>
+                            <option value="autre">Autre</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <textarea name="message" rows="5" placeholder="D\u00e9crivez votre projet..." required></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">Envoyer le message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <a href="#" class="logo">NOVA<span>GRAPH</span></a>
+            <p>&copy; 2026 Nova Graph. Tous droits r\u00e9serv\u00e9s.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Navbar scroll effect
+        window.addEventListener('scroll', function() {
+            const navbar = document.getElementById('navbar');
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+
+        // Smooth scroll for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(function(anchor) {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                var target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+                }
+                // Close mobile menu after click
+                document.querySelector('.nav-links').classList.remove('active');
+            });
+        });
+    </script>
+
+</body>
+</html>
